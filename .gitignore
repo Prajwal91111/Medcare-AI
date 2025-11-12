@@ -1,0 +1,30 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# Ignore all .env files in the project
+.env
+.env.*
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model files
+*.pkl
+
+# Logs & Debugging files
+logs/
+*.log
+
+# Package files
+package-lock.json
+
+# System files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
